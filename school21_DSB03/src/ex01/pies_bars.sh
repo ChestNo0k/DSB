@@ -1,0 +1,1 @@
+termgraph data.dat --width 60 --color {green,cyan}

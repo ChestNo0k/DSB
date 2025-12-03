@@ -1,0 +1,15 @@
+Sat Mar  1 14:14:34 2025    output.prof
+
+         921242 function calls (887276 primitive calls) in 5.939 seconds
+
+   Ordered by: cumulative time
+   List reduced from 2030 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    196/1    0.003    0.000    5.939    5.939 {built-in method builtins.exec}
+        1    0.001    0.001    5.939    5.939 financial.py:1(<module>)
+       29    0.002    0.000    5.857    0.202 __init__.py:1(<module>)
+        1    0.001    0.001    3.540    3.540 financial.py:34(main)
+    249/4    0.007    0.000    2.425    0.606 <frozen importlib._bootstrap>:1349(_find_and_load)
+
+
